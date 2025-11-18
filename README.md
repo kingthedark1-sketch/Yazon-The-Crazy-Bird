@@ -35,6 +35,7 @@ The App requests the following permissions:
 - **INTERNET**: Required for displaying ads
 - **ACCESS_NETWORK_STATE**: To check network connectivity for ads
 - **VIBRATE**: For haptic feedback during gameplay (optional)
+- **AD_ID** (Android 13+): Required for Google AdMob to display personalized advertisements. This permission allows AdMob to access your advertising identifier for ad targeting and measurement purposes
 
 ### 8. Changes to Privacy Policy
 We may update this Privacy Policy from time to time. We will notify users of any significant changes through app updates.
@@ -75,6 +76,7 @@ If you have any questions about this Privacy Policy, please contact us at:
 - **الإنترنت (INTERNET)**: مطلوب لعرض الإعلانات
 - **حالة الشبكة (ACCESS_NETWORK_STATE)**: للتحقق من اتصال الشبكة للإعلانات
 - **الاهتزاز (VIBRATE)**: للتغذية الحسية أثناء اللعب (اختياري)
+- **المعرّف الإعلاني (AD_ID)** (Android 13 وما فوق): مطلوب لـ Google AdMob لعرض الإعلانات المخصصة. يسمح هذا الإذن لـ AdMob بالوصول إلى معرّفك الإعلاني لأغراض استهداف الإعلانات وقياس الأداء
 
 ### 8. التغييرات في سياسة الخصوصية
 قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. سنقوم بإخطار المستخدمين بأي تغييرات مهمة من خلال تحديثات التطبيق.
